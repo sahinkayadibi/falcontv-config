@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "m3uLists": [
+    {
+      "name": "Ulusal Kanallar",
+      "url": "https://ornek-m3u-linkin.com/liste.m3u"
+    }
+  ],
+  "siteSources": [
+    {
+      "name": "Kaynak 1",
+      "baseUrl": "https://ornek-site.com",
+      "enabled": true
+    }
+  ]
+}
