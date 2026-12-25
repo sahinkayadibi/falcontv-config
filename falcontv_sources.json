@@ -1,16 +1,30 @@
 {
-  "version": 1,
+  "version": 2,
   "m3uLists": [
     {
       "name": "Ulusal Kanallar",
-      "url": "https://ornek-m3u-linkin.com/liste.m3u"
+      "url": "https://ornek-m3u-linkin.com/ulusal.m3u"
+    },
+    {
+      "name": "Spor ve Belgesel",
+      "url": "https://ornek-m3u-linkin.com/spor.m3u"
     }
   ],
   "siteSources": [
     {
-      "name": "Kaynak 1",
-      "baseUrl": "https://ornek-site.com",
+      "name": "Site 1",
+      "baseUrl": "https://birinci-site.com",
       "enabled": true
+    },
+    {
+      "name": "Site 2",
+      "baseUrl": "https://ikinci-site.com",
+      "enabled": true
+    },
+    {
+      "name": "Site 3",
+      "baseUrl": "https://ucuncu-site.com",
+      "enabled": false
     }
   ]
 }
