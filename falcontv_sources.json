@@ -1,5 +1,4 @@
 {
-  "version": 2,
   "m3uLists": [
     {
       "name": "Ulusal Kanallar",
@@ -8,23 +7,137 @@
     {
       "name": "Spor ve Belgesel",
       "url": "https://ornek-m3u-linkin.com/spor.m3u"
+    },
+    {
+      "name": "vavo",
+      "url": "http://xbyte.lxi.be/vavoTV.php?ID\u003dTurkey.m3u"
+    },
+    {
+      "name": "büyük",
+      "url": "http://1.sharkpro.ink:80/get.php?username\u003d25902284\u0026password\u003d85306890\u0026type\u003dm3u_plus"
     }
   ],
   "siteSources": [
     {
-      "name": "Site 1",
+      "baseUrl": "https://www.hdfilmcehennemi.is",
+      "enabled": true,
+      "name": "HdFilmCehennemi"
+    },
+    {
+      "baseUrl": "https://www.dizibox.live",
+      "enabled": true,
+      "name": "Dizibox"
+    },
+    {
+      "baseUrl": "https://diziboxen.top",
+      "enabled": true,
+      "name": "InatBox"
+    },
+    {
       "baseUrl": "https://birinci-site.com",
-      "enabled": true
+      "enabled": true,
+      "name": "Site 1"
     },
     {
-      "name": "Site 2",
       "baseUrl": "https://ikinci-site.com",
-      "enabled": true
+      "enabled": true,
+      "name": "Site 2"
     },
     {
-      "name": "Site 3",
       "baseUrl": "https://ucuncu-site.com",
-      "enabled": false
+      "enabled": true,
+      "name": "Site 3"
+    },
+    {
+      "baseUrl": "https://www.fullhdfilmizlesene.now",
+      "enabled": true,
+      "name": "Fullhdfilmizlesene"
+    },
+    {
+      "baseUrl": "https://tvdiziler.tv",
+      "enabled": true,
+      "name": "1080p tvdiziler"
+    },
+    {
+      "baseUrl": "https://ultrahdfilmizle.com",
+      "enabled": true,
+      "name": "Ultrahdfilmizle"
+    },
+    {
+      "baseUrl": "https://dizipalorjinal35.com",
+      "enabled": true,
+      "name": "Dizipalorjinal35"
+    },
+    {
+      "baseUrl": "https://www.ddizi.tel",
+      "enabled": true,
+      "name": "Ddizi"
+    },
+    {
+      "baseUrl": "https://dizipal1838.com",
+      "enabled": true,
+      "name": "Dizipal1837"
+    },
+    {
+      "baseUrl": "https://dizipal2336.com",
+      "enabled": true,
+      "name": "Dizipal2334"
+    },
+    {
+      "baseUrl": "https://filmmodu2.live",
+      "enabled": true,
+      "name": "Filmmodu2"
+    },
+    {
+      "baseUrl": "https://dizirella.one",
+      "enabled": true,
+      "name": "Dizirella"
+    },
+    {
+      "baseUrl": "https://www.youtube.com",
+      "enabled": true,
+      "name": "pat mat"
+    },
+    {
+      "baseUrl": "https://ddizibox.live",
+      "enabled": true,
+      "name": "Ddizibox"
+    },
+    {
+      "baseUrl": "https://dizi90.life",
+      "enabled": true,
+      "name": "Dizi90"
+    },
+    {
+      "baseUrl": "https://www.trdiziizle.tv",
+      "enabled": true,
+      "name": "Trdiziizle"
+    },
+    {
+      "baseUrl": "https://dizilla.so",
+      "enabled": true,
+      "name": "Dizilla"
+    },
+    {
+      "baseUrl": "https://roketdizi.life",
+      "enabled": true,
+      "name": "Roketdizi"
+    },
+    {
+      "baseUrl": "https://www.youtube.com",
+      "enabled": true,
+      "name": "Youtube"
+    },
+    {
+      "baseUrl": "https://raw.githubusercontent.com/GitLatte/patr0n/refs/heads/site/lists/power-sinema.m3u",
+      "enabled": true,
+      "name": "Power Sinema M3U"
+    },
+    {
+      "baseUrl": "https://antensiztv.com.tr/turktv.m3u",
+      "enabled": true,
+      "name": "Türk TV M3U Listesi"
     }
-  ]
+  ],
+  "version": 1
 }
